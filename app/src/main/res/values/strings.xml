@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">MedidoresApp</string>
+
+    <string name="title_list_screen">Registro de medidores</string>
+    <string name="empty_list_message">Sin registros aún...</string>
+    <string name="fab_add_label">Agregar medición</string>
+
+    <string name="title_form_screen">Registro Medidor</string>
+    <string name="label_medidor">Medidor</string>
+    <string name="label_fecha">Fecha (YYYY-MM-DD)</string>
+    <string name="label_tipo_medidor">Medidor de:</string>
+
+    <string name="option_agua">Agua</string>
+    <string name="option_luz">Luz</string>
+    <string name="option_gas">Gas</string>
+
+    <string name="button_registrar_medicion">Registrar medición</string>
+</resources>
